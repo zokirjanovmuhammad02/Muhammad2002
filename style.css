@@ -1,0 +1,286 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+  background-color: #facc15; /* saytning sariq foni */
+  color: #1e293b; /* matn rangini qora-yashil qilib kontrast beramiz */
+}
+
+
+}
+
+}
+.projects {
+  display: flex;
+  gap: 20px; /* kartochkalar orasidagi bo‘sh joy */
+  justify-content: center; /* markazga joylash */
+  flex-wrap: wrap; /* kichik ekranlarda pastga tushadi */
+}
+
+.projects div {
+  width: 250px; /* har bir karta kengligi */
+  background-color: #94a3b8;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.projects {
+  display: flex;
+  justify-content: center; /* markazga joylash */
+}
+
+.projects div {
+  width: 300px; /* kengligi biroz kattaroq */
+  background-color: #6366f1; /* chiroyli moviy rang */
+  color: white; /* matn rangini oq qilamiz */
+  padding: 25px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease;
+}
+
+/* Hover effekt (ustiga kelganda biroz kattalashadi) */
+.projects div:hover {
+  transform: scale(1.05);
+}
+/* Kichik ekranlar uchun (telefon) */
+@media (max-width: 600px) {
+  .projects {
+    flex-direction: column; /* kartochkalar pastga tushadi */
+    align-items: center; /* markazga joylash */
+  }
+
+  .projects div {
+    width: 80%; /* ekran bo‘yicha kengligi */
+    margin-bottom: 20px; /* kartochkalar orasida bo‘sh joy */
+  }
+}
+.projects {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+  perspective: 1000px; /* 3D effekt uchun */
+}
+
+.project-card {
+  width: 280px;
+  background: linear-gradient(135deg, #6366f1, #22c55e);
+  color: white;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+}
+
+.project-card:hover {
+  transform: rotateY(10deg) rotateX(5deg) scale(1.05);
+  box-shadow: 0 20px 30px rgba(0,0,0,0.6);
+}
+
+.links {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  background-color: #facc15;
+  color: black;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #eab308;
+  transform: translateY(-3px);
+}
+
+.icon-link {
+  font-size: 20px;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+
+.icon-link:hover {
+  transform: rotate(15deg) scale(1.2);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .projects {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .project-card {
+    width: 80%;
+    margin-bottom: 20px;
+  }
+}
+ .about {
+  max-width: 700px;
+  margin: 50px auto;
+  padding: 30px;
+  background: linear-gradient(135deg, #f97316, #f43f5e);
+  color: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+  text-align: center;
+  font-size: 18px;
+  line-height: 1.6;
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  transform-style: preserve-3d;
+}
+
+.about:hover {
+  transform: rotateY(5deg) rotateX(3deg) scale(1.03);
+  box-shadow: 0 20px 35px rgba(0,0,0,0.6);
+}
+.hero {
+  text-align: center;      /* hamma matn markazda */
+  margin-top: 50px;
+}
+
+.hero .salam {
+  font-size: 36px;         /* kattaroq shrift */
+  color: #000000;          /* qora rang */
+  font-weight: bold;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 60px;
+  background: linear-gradient(90deg, #f43f5e, #6366f1, #22c55e);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+  text-transform: uppercase;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+}
+
+.hero p {
+  font-size: 24px;
+  color: #334155;
+  margin-top: 10px;
+  font-weight: 500;
+}
+
+
+/* Gradient animatsiya */
+@keyframes gradientText {
+  0% {background-position: 0%;}
+  50% {background-position: 100%;}
+  100% {background-position: 0%;}
+}
+.skills {
+  background: linear-gradient(-45deg, #f97316, #f43f5e, #6366f1, #22c55e);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+}
+
+@keyframes gradientBG {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+
+}
+
+.skill-list {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 800px;
+}
+
+.skill-card {
+  background: linear-gradient(135deg, #6366f1, #22c55e);
+  color: white;
+  padding: 20px 40px;
+  border-radius: 15px;
+  width: 200px;
+  text-align: center; /* <--- MATN MARKAZGA */
+  font-size: 20px;
+  font-weight: bold;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+}
+
+.skill-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 25px rgba(0,0,0,0.5);
+}
+
+.progress-bar {
+  background: rgba(255,255,255,0.2);
+  height: 10px;
+  border-radius: 5px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background: linear-gradient(90deg, #facc15, #f43f5e);
+  width: 0%;
+  border-radius: 5px;
+  animation: progressAnim 1.5s forwards;
+}
+
+@keyframes progressAnim {
+  to { width: inherit; } /* width qiymatini HTML dan oladi */
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .skill-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+.contact {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #f97316, #f43f5e);
+  color: white;
+  border-radius: 25px;
+  margin: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+.contact h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.contact p {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.contact .phone a {
+  color: #facc15;
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.contact .phone a:hover {
+  color: #ffffff;
+}
